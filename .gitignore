@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.so
+.env
+.venv/
+venv/
+env/
+
+# Audio files (can be large)
+examples/audio_samples/*.wav
+examples/audio_samples/*.mp3
+examples/audio_samples/*.flac
+
+# Model cache
+.ollama/
+models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
